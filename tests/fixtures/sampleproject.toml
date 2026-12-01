@@ -1,0 +1,8 @@
+version = 1
+
+[[publishers]]
+kind = "GitHub"
+repository = "pypa/sampleproject"
+workflow = "release.yml"
+refs = ["refs/heads/main"]
+runner_environments = ["github-hosted"]

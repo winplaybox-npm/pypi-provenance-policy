@@ -1,0 +1,15 @@
+# pypi-provenance-policy policy, format version 1.
+version = 1
+
+# Every listed predicate type needs at least one verified attestation per file.
+required_predicate_types = ["https://docs.pypi.org/attestations/publish/v1"]
+
+# Allowed Trusted Publishers. An attestation must match one of these entries.
+[[publishers]]
+kind = "GitHub"
+repository = "winplaybox-npm/python-env-contract"
+workflow = "publish.yml"
+environment = "pypi"
+refs = ["refs/tags/v*", "refs/heads/main"]
+triggers = ["release", "push", "workflow_dispatch"]
+runner_environments = ["github-hosted"]
